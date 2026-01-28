@@ -1,0 +1,13 @@
+site_name: DW_B2B
+theme:
+  name: material
+plugins:
+  - search
+  - mkdocstrings
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quickstart: quickstart.md
+  - Concepts: concepts.md
+  - Examples: examples.md
+  - API: api.md
